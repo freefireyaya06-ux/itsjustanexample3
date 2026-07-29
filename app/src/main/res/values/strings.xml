@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Cursor Control</string>
+    <string name="accessibility_service_description">Lets Cursor Control tap and click at the on-screen cursor\'s position in other apps.</string>
+</resources>
